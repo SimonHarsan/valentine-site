@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>Pentru tine ❤️</title>
+    <style>
+        body {
+            background: linear-gradient(to right, #ff9a9e, #fad0c4);
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .card {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            color: #e91e63;
+        }
+
+        button {
+            padding: 10px 25px;
+            margin: 15px;
+            font-size: 18px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        .yes {
+            background-color: #4caf50;
+            color: white;
+        }
+
+        .no {
+            background-color: #f44336;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Vrei să fii Valentine-ul meu? 💖</h1>
+        <p>Pe 14 februarie… mi-ar plăcea să fie cu tine.</p>
+
+        <button class="yes" onclick="sayYes()">Da</button>
+        <button class="no" onclick="sayNo()">Nu</button>
+    </div>
+    <script>
+        const noBtn = document.querySelector(".no");
+
+        noBtn.addEventListener("mouseover", () => {
+            const x = Math.random() * 200 - 100;
+            const y = Math.random() * 200 - 100;
+            noBtn.style.transform = `translate(${x}px, ${y}px)`;
+        });
+    </script>
+
+    <script>
+        function sayYes() {
+            alert("Yeeey! Abia aștept! ❤️");
+        }
+
+        function sayNo() {
+            alert("Mai gândește-te… eu tot te aștept 😊");
+        }
+    </script>
+</body>
+</html>
